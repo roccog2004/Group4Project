@@ -1,12 +1,11 @@
-# Group4Project
 # MIST4610 Group 4 Project 1 
 # Team Name 
 21479 Group 4
 ## Team Members 
- 1. Raines Harvard [@RainesHarvard237](https://www.github.com/RainesHarvard237)
- 2. Grace Klatt [@gracecklatt](https://www.github.com/gracecklatt)
- 3. Rocco Garcia [@roccog2024](https://www.github.com/roccog2024)
- 4. Kory Cote [@Korycote](https://www.github.com/Korycote)
+ 1. Raines Harvard [@RainesHarvard237](https://github.com/RainesHarvard237/Raines-Harvard-Group-4-MIST-Project-1-Hotel)
+ 2. Grace Klatt [@gracecklatt](https://github.com/gracecklatt/MIST-4610-Hotel/blob/main/README.md)
+ 3. Rocco Garcia [@roccog2024](https://github.com/roccog2004/Group4Project)
+ 4. Kory Cote [@Korycote](https://github.com/Korycote/Hotel-MIST4610)
 
 ## Problem Description
 The goal of this project is to model and build a relational database for the general operations of an organization. For our project we decided to create our data model for a fully functioning service hotel. The central entity in the model is Reservation which allows a tie to guest, rooms, employees, promotions, and financial data. The hotel operates a variety of departments and services, including a bar and restaurant, housekeeping, maintenance, and promotional campaigns. Our goal is to accurately model these relationships and generate sample data similar to that of a real hotel. Additionally, we will use the data model to create queries that can provide business insight into a hotel's daily operations, revenue performance, and service efficiency.
@@ -36,7 +35,8 @@ The **HouseKeeping_Record** entity tracks each instance of a room being cleaned 
 
 Lastly, the **Review** entity allows quests to leave a review, star rating, any comments they want to share regarding reservation. Each review is tied to one reservation, which allows guests to share any feedback.
 
-<img width="1757" height="1160" alt="image" src="https://github.com/user-attachments/assets/ed3196a2-dc35-48dc-8e0d-3c3cecb65cf3" />
+<img width="1269" height="833" alt="correct data model for project 1" src="https://github.com/user-attachments/assets/cc12d5b1-4348-43e1-ae2a-b2b729e9b5e7" />
+
 
 # Data Dictionary 
 **Table: Reservation**
@@ -142,7 +142,8 @@ Query 4 allows hotel management to better understand how guest satisfaction corr
 
 5. Give the names of all employees who cleaned a room where the notes mention - something dirty or damaged.
 <img width="647" height="797" alt="image" src="https://github.com/user-attachments/assets/0c5b18e2-2796-4f47-b1d3-53a6f098f534" />
- 
+
+Query 5 finds the names of employees who cleaned a room where something was noted as dirty or damaged, this helps management note where items may need to be replaced or checked up on.
 
 6. Lists the five items that have generated the highest the highest total revenue across all service orders, including the outlet they belong to and total units sold.
 <img width="817" height="756" alt="image" src="https://github.com/user-attachments/assets/d54dd7fa-7317-4805-88b9-f45fc3832d25" />
@@ -151,22 +152,21 @@ Query 6 identifies the hotel's best-selling menu items by total revenue. The man
 
 7. Lists the invoice with the most expensive reservation.
 <img width="822" height="362" alt="image" src="https://github.com/user-attachments/assets/358f819b-c97f-4d91-aacb-94dabc9399e2" />
-This query allows hotel management to identify the guest associated with the highest invoice total in the system. It helps staff and executives see which reservation generated the most revenue, which can be useful for tracking high-value guests and allow the company to capitalize off them. This query also allows them to review financial billing activities.
 
-
-Query 7
+Query 7 allows hotel management to identify which guest associated with the highest invoice total in the system. It helps staff and executives see which reservation generated the most revenue, which can be useful for tracking high-value guests and allow the company to capitalize off them. This query also allows them to review financial billing activities.
 
 8. Lists how many times the most popular menu item was consumed.
 <img width="823" height="427" alt="image" src="https://github.com/user-attachments/assets/e8f3ba0f-d24d-45f9-86aa-e7bcf1454aa0" />
 
-Query 8
+Query 8 helps depict how often the most popular menu item was ordered. This aids the restaurant when designing new menus and cuisine. They can design their menus around what customers are ordering. 
 
 10. Calculate the percentage of guests that paid for their reservation with a credit card.
 <img width="802" height="421" alt="image" src="https://github.com/user-attachments/assets/4bf6b0f2-0b05-4508-8153-afa1d83c52b6" />
 
 Query 9 counts the number of employees who have held the role of "front desk agent." It works by filtering the Employee table for only those records where the role column matches the title "front desk agent" and uses the COUNT(*) function to return the total number. This helps mangement organize how many staff members are assigned to the front desk. 
 
-10. 
+10.  Lists the payment ID made in July 2025
+
 <img width="607" height="615" alt="image" src="https://github.com/user-attachments/assets/40fb002b-929b-40d9-8f9c-043618660ece" />
 
-Query 10 selects the payment_id column and filters to show where the payment_date column year is 2025 and the month is July. 
+Query 10 selects the payment_id column and filters to show where the payment_date column year is 2025 and the month is July. This is helpful to track payments recieved in a specific month and year. 
