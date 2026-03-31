@@ -158,7 +158,8 @@ Query 7 allows hotel management to identify which guest associated with the high
 8. Lists how many times the most popular menu item was consumed.
 <img width="823" height="427" alt="image" src="https://github.com/user-attachments/assets/e8f3ba0f-d24d-45f9-86aa-e7bcf1454aa0" />
 
-Query 8 helps depict how often the most popular menu item was ordered. This aids the restaurant when designing new menus and cuisine. They can design their menus around what customers are ordering. 
+This query allows hotel management to identify the guest associated with the highest invoice total in the system. It helps staff and executives see which reservation generated the most revenue, which can be useful for tracking high-value guests and allow the company to capitalize off them. This query also allows them to review financial billing activities.
+ 
 
 10. Calculate the percentage of guests that paid for their reservation with a credit card.
 <img width="802" height="421" alt="image" src="https://github.com/user-attachments/assets/4bf6b0f2-0b05-4508-8153-afa1d83c52b6" />
